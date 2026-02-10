@@ -1,0 +1,96 @@
+.container {
+  border: 2px solid #0b2b5fb2;
+  border-radius: 20px;
+  background: white;
+  width: 480px;
+  margin: 40px auto;
+  padding: 40px;
+  color: black;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+/* 헤더 */
+h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  color: #1d1d1d;
+  margin-bottom: 30px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #0b2b5fb2;
+}
+
+form {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #0b2b5fb2;
+  background: white;
+  font-size: 15px;
+  color: black;
+}
+
+form button {
+  padding: 12px 16px;
+  border: none;
+  background: #0b2b5fe5;
+  color: white;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+form button:hover {
+  background: #071d41;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+.todo-item {
+  display: flex;
+  margin-bottom: 40px;
+  border-bottom: 1px solid #0b2b5f6b;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.todo-item span {
+  margin-left: 10px;
+}
+
+.delete {
+  border: none;
+  background: none;
+  padding: 2px;
+  margin: 3px 10px;
+  cursor: pointer;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.stats-box {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0;
+}
+
+.EmptyState {
+  margin-bottom: 40px;
+}
